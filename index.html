@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101626" />
+    <title>冬日来信 · 圣诞树夜</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='58'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="experience">
+      <header class="masthead">
+        <div class="brand">
+          <span class="brand-mark">✳</span>
+          <span>冬日来信</span>
+        </div>
+        <p class="edition">A LITTLE CHRISTMAS MOMENT</p>
+        <button id="musicButton" class="music-button" type="button" aria-label="播放圣诞旋律">
+          <span id="musicIcon" class="music-icon">♫</span>
+          <span id="musicLabel">播放旋律</span>
+        </button>
+      </header>
+
+      <section id="scene" class="scene" aria-label="飘雪中的圣诞树">
+        <canvas id="sceneCanvas"></canvas>
+        <div class="scene-copy">
+          <p>在雪落下来的时候</p>
+          <h1>留一盏灯，<em>给冬天。</em></h1>
+        </div>
+        <div class="scene-caption" aria-hidden="true">
+          <span class="caption-line"></span>
+          <span>静静看一会儿，也很好</span>
+        </div>
+        <button id="lightsButton" class="lights-button" type="button">
+          <span class="sun-symbol">✧</span>
+          <span id="lightsLabel">点亮树灯</span>
+        </button>
+        <div class="sound-note" id="soundNote">原创铃音 · 点击播放</div>
+      </section>
+
+      <footer class="footer">
+        <span>雪花会落，星星会亮。</span>
+        <span class="footer-right">无关紧要的美好 <i>✦</i></span>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
